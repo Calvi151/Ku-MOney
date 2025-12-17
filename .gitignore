@@ -1,0 +1,14 @@
+# Backend (Laravel)
+backend-clean/.env
+backend-clean/vendor/
+backend-clean/node_modules/
+
+# Frontend
+frontend-clean/node_modules/
+frontend-clean/dist/
+frontend-clean/build/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
